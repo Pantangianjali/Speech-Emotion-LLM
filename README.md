@@ -1,6 +1,9 @@
 # Speech Emotion Recognition using LLMs
 
 **Tech Stack**: Python, LangChain, OpenAI API, AWS Bedrock, Hugging Face, Flask, AWS Lambda
+> Built for enterprise-scale deployment — applicable to customer 
+> sentiment analysis, mental health monitoring, and financial 
+> services client experience platforms.
 
 ### Key Results
 - **91% F1-score** on 7 emotion classes: happy, sad, angry, fear, surprise, disgust, neutral
